@@ -1,5 +1,7 @@
 {
   "items": {
-    "panel-flickable": "."
+    "panel-flickable": ".",
+    "panel-look": ".",
+    "panel-button": "."
   }
 }

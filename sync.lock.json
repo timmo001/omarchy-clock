@@ -4,6 +4,16 @@
       "item": "panel-flickable",
       "sha": "0727fdc23d4e989cea6cf8b87d10b315cd659925",
       "hash": "dd69137ac7d6cdbaf2aa7323eef6ba824fa75665009a2dc8f17a8d94a6c25023"
+    },
+    "PanelLook.qml": {
+      "item": "panel-look",
+      "sha": "2701c94fa405898245e4563840ca4c87829966da",
+      "hash": "e55f3e34c4dad9a025f86e031655f4e858a4e78385452c1647c8d1633765baf1"
+    },
+    "PanelButton.qml": {
+      "item": "panel-button",
+      "sha": "2701c94fa405898245e4563840ca4c87829966da",
+      "hash": "b25b43c0d9cefd90a060a13371b188ee3ac91b4e4d92f72db68b57e559b734e3"
     }
   }
 }
