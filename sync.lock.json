@@ -2,8 +2,8 @@
   "copies": {
     "PanelFlickable.qml": {
       "item": "panel-flickable",
-      "sha": "0969862b88540de9f8f7cc8e1e33b4c5172d8b4b",
-      "hash": "81d38ae8379da73a851fe863d9f4fc09ba21f33ba4ebaf7586a032a1012e9ee4"
+      "sha": "0727fdc23d4e989cea6cf8b87d10b315cd659925",
+      "hash": "dd69137ac7d6cdbaf2aa7323eef6ba824fa75665009a2dc8f17a8d94a6c25023"
     }
   }
 }
