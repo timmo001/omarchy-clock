@@ -301,7 +301,8 @@ Panel {
             text: Qt.formatTime(secondClock.date, "HH:mm:ss")
             color: root.contentForeground
             font.family: root.contentFontFamily
-            font.pixelSize: 52
+            // 52px at the default 12px font, scaled with the user's font size
+            font.pixelSize: Style.fontPx(52 / 12)
             font.bold: true
           }
 
@@ -331,10 +332,10 @@ Panel {
               ? Style.hoverStateColor(root.contentForeground, Commons.Color.accent)
               : root.contentForeground
             font.family: root.contentFontFamily
-            font.pixelSize: 40
+            font.pixelSize: Style.fontPx(40 / 12)
             font.bold: true
             fontSizeMode: Text.HorizontalFit
-            minimumPixelSize: 20
+            minimumPixelSize: Style.fontPx(20 / 12)
 
             MouseArea {
               id: heroMouse
@@ -463,7 +464,7 @@ Panel {
                   radius: parent.radius
                   color: Style.selectedStateColor(root.contentForeground, Commons.Color.accent)
 
-                  Behavior on width { NumberAnimation { duration: 160; easing.type: Easing.OutCubic } }
+                  Behavior on width { NumberAnimation { duration: Style.duration(160); easing.type: Easing.OutCubic } }
                 }
               }
             }
@@ -520,7 +521,7 @@ Panel {
                   radius: parent.radius
                   color: Style.selectedStateColor(root.contentForeground, Commons.Color.accent)
 
-                  Behavior on width { NumberAnimation { duration: 160; easing.type: Easing.OutCubic } }
+                  Behavior on width { NumberAnimation { duration: Style.duration(160); easing.type: Easing.OutCubic } }
                 }
               }
 
