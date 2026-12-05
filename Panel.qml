@@ -453,7 +453,7 @@ Panel {
                 anchors.rightMargin: Style.space(12)
                 anchors.verticalCenter: parent.verticalCenter
                 height: Style.space(6)
-                radius: Style.cornerRadius > 0 ? height / 2 : 0
+                radius: height / 2
                 color: Qt.rgba(root.contentForeground.r, root.contentForeground.g, root.contentForeground.b, 0.12)
 
                 Rectangle {
@@ -510,7 +510,7 @@ Panel {
                 anchors.rightMargin: Style.space(12)
                 anchors.verticalCenter: parent.verticalCenter
                 height: Style.space(6)
-                radius: Style.cornerRadius > 0 ? height / 2 : 0
+                radius: height / 2
                 color: Qt.rgba(root.contentForeground.r, root.contentForeground.g, root.contentForeground.b, 0.12)
 
                 Rectangle {
@@ -577,7 +577,7 @@ Panel {
                 Rectangle {
                   width: root.weekColumnWidth
                   height: Style.space(16)
-                  radius: Style.cornerRadius
+                  radius: Style.space(8)
                   color: weekStartMouse.containsMouse
                     ? Style.hoverFillFor(root.contentForeground, Commons.Color.accent)
                     : "transparent"
@@ -664,7 +664,7 @@ Panel {
 
                       width: root.cellWidth
                       height: root.cellHeight
-                      radius: Style.cornerRadius
+                      radius: Style.space(8)
                       // Today is outlined, not filled: a lit-up block shouts
                       // over a grid this quiet.
                       color: "transparent"
@@ -731,6 +731,7 @@ Panel {
               }
 
               PanelActionButton {
+                radius: height / 2
                 // Pulled out by the button's own padding so the glyph, not
                 // its hit box, lines up with the "2026" on the year rail.
                 anchors.left: parent.left
@@ -744,6 +745,7 @@ Panel {
               }
 
               PanelActionButton {
+                radius: height / 2
                 anchors.right: parent.right
                 anchors.rightMargin: -Style.space(8)
                 anchors.verticalCenter: parent.verticalCenter
