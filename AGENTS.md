@@ -17,8 +17,11 @@ no build and no CLI.
 
 ## Checks
 
-- `mise run check` before committing. It validates the plugin with
-  `omarchy plugin validate`, lints the QML with `qmllint`, and checks formatting.
+- `mise run check` before committing. It lints the QML with `qmllint` and
+  checks formatting, so it runs on machines without Omarchy too.
+- `mise run check:plugin` validates the plugin with `omarchy plugin validate`
+  and lints the QML. It needs the `omarchy` command, so run it on an Omarchy
+  machine whenever `manifest.json` or the QML changes.
 - `mise run format` writes formatting and `mise run lint` runs `qmllint` alone.
 - `hk check --all` runs the shared Markdown, YAML, Actions and shell lints from
   `timmo001/workflows`. The pre-push hook runs those and `mise run lint`.
@@ -26,8 +29,8 @@ no build and no CLI.
 ## Rollout
 
 - Work on `main`. Commit each change on its own, and push once `mise run check`
-  passes.
+  passes, and `mise run check:plugin` too when the plugin changed.
 - Users get changes by updating the plugin from this repository, so `main`
-  should always pass `mise run check`.
+  should always pass both.
 - `.agents/skills/` and `skills-lock.json` are synced from `timmo001/skills`.
   Change them there, not here.

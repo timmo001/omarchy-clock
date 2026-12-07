@@ -21,9 +21,17 @@ description = "Check formatting without writing"
 run = "prettier --check ."
 
 [tasks.check]
-depends = ["validate", "lint", "format:check"]
+description = "Lint the QML and check formatting"
+depends = ["lint", "format:check"]
+
+[tasks."check:plugin"]
+description = "Validate the plugin manifest and lint the QML"
+# Apart from check, as it needs the omarchy command, which only Omarchy
+# machines have.
+depends = ["validate", "lint"]
 
 [tasks.validate]
+description = "Validate the Omarchy plugin manifest"
 run = "omarchy plugin validate ."
 
 [tasks.lint]
